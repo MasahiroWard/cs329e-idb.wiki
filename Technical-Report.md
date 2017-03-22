@@ -6,7 +6,7 @@
 ---
 # Introduction
 
-In today's society, it is difficult for the hungry person to chose what to eat. There are countless options of cuisines, dishes, and ingredients that could go together to satisfy the primal urge of hunger. In order to make the decision easier, our team wanted to create a website that could be used to navigate the maze of cooking. 
+In today's society, it is next to impossible for a hungry person to chose the perfect meal to satisfy that craving. There are countless options of cuisines, dishes, and ingredients that could go together to satisfy the primal urge of hunger. In order to make the decision-making process easier, our team envisioned a website that could be used as a shining beacon of light through the dense fog of cooking.
 
 Focusing on 3 different cuisines, our website outlines several different recipes composed of a plethora of ingredients. To the aspiring chef, these three pillars will provide multiple recipes based on what the cook has in their pantry. For instance, rice is used throughout many cultures in many dishes; our rice page will delve into all recipes containing this ingredient. 
 
