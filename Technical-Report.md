@@ -44,6 +44,10 @@ The following image illustrates the flow diagram of our website. It is created u
 ## Use cases
 Aspiring chefs require guidance on their journey into the culinary arts. Our website aims to serve everyone: from Gordon Ramsey to a clueless high-schooler, our website maintains a clean and direct user interface which allows the exploration of the art of cooking. 
 
+For example, someone may be browsing the website looking for a recipe in the Japanese cuisine. That person may want to cook sushi, and click on the link to find the recipe. In the recipe, there are links to the ingredient rice. Once clicked, information about that ingredient would appear -- things such as calorie count, price, and even an additional reference. If there was another recipe that featured white rice, then there would a be a link to that recipe as well. 
+
+This feature is especially helpful for the chef who enjoys buying in bulk but also enjoys variety. Using the ingredients page, a chef can browse all recipes that contain a specific ingredient, in the chance that they want to make something else. 
+
 # Hosting
 ## Namecheap
 A domain name, "cookingti.me" was purchased for use in our usage in this project. Under the Advanced DNS settings, 2 "A Records" were created, with the host as "@" and the IP Address as 192.30.252.153 and 192.30.252.154, respectively. Finally, a CNAME Record was created pointing to Masahiroward.github.io.
