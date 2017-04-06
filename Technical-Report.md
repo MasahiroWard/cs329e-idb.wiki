@@ -73,4 +73,8 @@ The CNAME, or canonical name, allows for the aliasing of "cs329e-idb" repository
 # Web design
 The splash page was designed to display a home menu and provide easy navigation to our users. The navigation bar was created and included in every page to facilitate smooth browsing throughout the website. A Javascript script was included to add a fade in/fade out feature when navigating between the Cuisine, Recipes and Ingredients model pages. In further work, we could extend this functionality throughout the site. The script was created using Node.js and history.js packages. Every time you switch between the model pages, the table in the current page fades out and loads the table in the clicked/loaded page. The design of each page was created by Carol Huang and applied throughout the website.
 
+## Phase 2 Additions
+In order to bolster the database for our website, 3 more cuisines, 3 more recipes, and 3 more ingredients were added for a total of 18 html pages. The new html pages have correct links, and there are Bootstrap and Javascript that connect the pillar pages. For each pillar, there are two pages with three items each -- resulting in pagination, navigable by clicking the corresponding page number. 
+
+Additional information was added to each person’s biography to further emphasize the roles and responsibilities of each member. Other small additions were included such as color changes, font changes, etc., to increase user experience. 
 
