@@ -22,6 +22,10 @@ In order to capture a diverse array of foods, our website features different foo
 * Japanese cuisine focuses on bringing out the most savory flavors from the various ingredients.  With a focus on harmonizing the various ingredients of the seasons, Japanese cooking reminds one of a quiet life on a small farm or a fishing village.  Sushi being the most famous Japanese dish, our team determined that this would be the best recipe to start our website.
 * Indian cuisine focuses on the harmony of spices.  Many dishes from this large country rely on various masalas, or spice mixes, to bring out the flavor of their ingredients.  The hot climate of India has influenced the recipes here to become extremely spicy, and foreigners eating these dishes should beware of the tongue-burning effects that these meals can have.
 * French cuisine is the modern haute cuisine - literally “high cooking”, and with good reason.  Many French foods focus on the meticulous preparation of ingredients and careful presentation of the completed foods.  These dishes are characterized by their focus on exotic ingredients such as tongue and caviar, and were initially designed so that only the rich could eat them.  Recently, modern techniques and instruments have made haute cuisine available to most people, and our webpage supports this trend of accessibility by providing these delicious recipes to all.
+* Chinese cuisine is an important part of Chinese culture, which includes cuisines originating from the diverse regions of China, as well as from Chinese people in other parts of the world. Because of the Chinese diaspora, Chinese cuisine has influenced many other cuisines in Asia, while alterations made to cater the local North American palate with its merging alongside other cuisine elements in the continent evolved into a new Chinese/American cuisine separate from that of China and the rest of Asia.
+* Filipino cuisine consists of the food, preparation methods, and eating customs found in the Philippines. The style of cooking and the food associated with it have evolved over many centuries from their Austronesian origins to a mixed cuisine of Malay-Indonesian, Indian, Japanese, Chinese, Spanish, and American, in line with the major waves of influence that had enriched the cultures of the archipelago, as well as others adapted to indigenous ingredients and the local palate.
+* Greek cuisine is a Mediterranean cuisine. It has some common characteristics with the traditional cuisines of the Balkans, and Turkey.
+Contemporary Greek cookery makes wide use of vegetables, olive oil, grains, fish, wine, and meat (white and red, including lamb, poultry, rabbit and pork). Other important ingredients include olives, cheese, eggplant (aubergine), zucchini (courgette), lemon juice, vegetables, herbs, bread and yoghurt. The most commonly used grain is wheat; barley is also used. Common dessert ingredients include nuts, honey, fruits, and filo pastry.
 
 For each cuisine, there are several attributes that are listed in order to give further insight into the differences and similarities.
 
@@ -32,11 +36,19 @@ Recipes are what define a cuisine and the uniqueness associated with it. A chef 
 * Indian curry is a standard staple dish from India. Its highly distinctive yellow color comes from the copious amounts of turmeric added to this delicious dish. Chickpeas provide the base flavor for the curry and the fluffy white rice provides the distinctive pleasing texture of the dish on the palette. 
 * Sushi is by far the most famous Japanese dish that has propagated throughout the world so much it has become a seeming symbol of Japanese cuisine. Consisting of raw fish known as neta placed rice, sushi is an exotic concept that was born due to Japan’s special climate and its abundance of various fish.
 * Lemon Butter Scallops combine the tastes of sourness of lemons with the fullness of butter into the golden fried deliciousness of scallops. Add some pasta and you have perfection. The distinctive aroma of garlic perfectly complements the exotic character of the scallops. It is truly the epitome of French cuisine where greatness is standard.
+* Chinese Pepper Steak is a stir-fried Chinese American dish consisting of sliced beef steak (often flank, sirloin, or round) cooked with sliced green and/or red bell peppers and other seasonings such as soy sauce and ginger, and usually thickened with cornstarch. Sliced onions and bean sprouts are also frequent additions to the recipe. 
+* Grilled Chicken Adobo is the immersion of raw food, in this case chicken, in a stock (or sauce) composed variously of paprika, oregano, salt, garlic, and vinegar to preserve and enhance its flavor. Adobo was employed initially as a method of food preservation, but in time—with the advent of refrigeration methods—it came to be used primarily as a method of flavoring foods before cooking. Traditional preparations were created with the intent of flavoring
+* Moussaka is a dish that is layered and typically served hot. Often times, it is sautéed and served in the style of a casserole, and consumed warm or at room temperature. A variant is eaten cold, with a top layer made of milk-based sauce thickened with egg or flour.  
 
 The ingredients are as follows: 
 * Turmeric
 * White Rice
 * Wine
+* Bay Leaves 
+* Milk 
+* Soy Sauce 
+
+## Website Design 
 
 The following image illustrates the flow diagram of our website. It is created using the three pillars mentioned above, and provides various instances of each pillar.  Additionally, the attributes for each pillar were designed in such a way to provide easy access to the other two pillars.  For example, the Curry page will connect to both the Indian Cuisine and Turmeric pages, and provide links to the Cuisine and Ingredients pages separately.  This provides an easy way for the user to navigate throughout the pages, if he/she does not with to use the navigation bar.
 
