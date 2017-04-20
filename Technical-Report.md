@@ -60,6 +60,17 @@ For example, someone may be browsing the website looking for a recipe in the Jap
 
 This feature is especially helpful for the chef who enjoys buying in bulk but also enjoys variety. Using the ingredients page, a chef can browse all recipes that contain a specific ingredient, in the chance that they want to make something else. 
 
+# Tools 
+## Front End 
+Front end web development was handled primarily using Photoshop, CSS, and HTML. Carol Huang was in charge of designing the splash page, which became the theme for the rest of the website. Drawing upon the warm Spring nights with fresh apple pie in the windowsill, the front-end design is intentionally created to give that homely feel that is so characteristic of home-cooked meals. The boxy and minimalistic feel of modern websites are anti-thematic, as it invokes a clean-cut approach to the creative culinary art. 
+
+## Back End
+Since there is no database in this program, the back-end development was minimal in this project. Since all the data for the website was contained within the HTML files, Flask was utilized to provide a “micro-framework” for the existing website. 
+
+## Embedding Media Services 
+There are several types of media that are embedded in the website. Specifically, pictures are added for each instance of each item in each of the three pillars. These pictures are contained within the “static” folder, under the “images” folder. 
+
+
 # Hosting
 ## Namecheap
 A domain name, "cookingti.me" was purchased for use in our usage in this project. Under the Advanced DNS settings, 2 "A Records" were created, with the host as "@" and the IP Address as 192.30.252.153 and 192.30.252.154, respectively. Finally, a CNAME Record was created pointing to Masahiroward.github.io.
@@ -69,6 +80,53 @@ Our website was setup via GitHub Pages. A repository called "cs329e-idb" was cre
 
 The CNAME, or canonical name, allows for the aliasing of "cs329e-idb" repository from the Namecheap Domain. The Namecheap domain name has a CNAME profile that points to the "cs329e-idb" repository, which has a matching CNAME document with the redirected website's name. 
 
+## Flask
+Flask was used to implement the backend of our project. The setup was done following the guide provided by the TA. In order to use Flask, we had to change and modify the HTML and CSS files slightly. Specifically, the page links needed to be edited so that they corresponded with that in the app.py file. The app.py file contains the basic structure of our website application. Once these modifications have been made, all the HTML files are placed in a folder titled “Template.” This folder holds all the pages associated with the website. As for the CSS files, they are placed in a folder titled “CSS.” This folder is within another folder titled “static.” Within the static folder, there is another additional folder titled “images.” The images folder contains all images used for the website. Prior to using Flask, we need to install a virtual environment along with the associated packages. This virtual environment was then activated and flask was installed. Once flask is installed, we are able to run the flask application, specifically the app.py file. After editing all the HTML and CSS files as well as the folder structure, we are then able to move on to using Digital Ocean to host our website.
+
+## Digital Ocean 
+The Digital Ocean server setup was done in accordance with the Digital Ocean tutorial provided by the TA. The initial setup began with creating a Digital Ocean account and obtaining a promo code via github. Once this was completed, we began with a new droplet. First, we needed to link our NameCheap domain name with the Digital Ocean droplet. This was achieved by using the tutorial provided by the TA, entering the IP address and domain name on NameCheap and Digital Ocean. In order to access the droplet, we used a bash terminal, specifically through the use of ssh allowing us to login to our Digital Ocean droplet. Upon accessing our droplet, we proceeded to install and update apache and Web Server Gateway Interface (WSGI). The next step involved creating a Flask Application for our droplet. We cloned our repository from GitHub and then setup a virtual environment, similar to that of in Flask. For a basic check to confirm that the installation was successful, we activated the virtual environment and ran the app.py file. Confirming a successful installation, we then created a “__init__.py” file. This file is needed in order for our main cs329e-idb folder to be a module. Following this, we configured a new virtual host setting the server name to that of our website and then enabled it. The next step was creating a .wsgi file. This file is used by Apache in order for the Flask app to work. Once this file is created, Apache is restarted. The app.py file is changed to include the ip address of our droplet. Finally, activating the virtual environment the app.py file ran again allowing us to access our website via both the IP Address as well as the domain name.
+
+## Planning Poker 
+The design team used planitpoker.com in order to estimate times of completion for various user stories. User stories, in this case, take the form of “As a <role>, I want <feature> so that <reason>.” For this phase of the project, the design team created five different scenarios, each with a different role/feature/reason. Using planitpoker.com, the team voted on the time to implement the user story, and then came to a consensus on the decision. The 5 stories, as well as the resulting consensus, is described below. 
+
+### User Story #1 
+* Story: As a user, I want to be able to navigate easily through the different pillars so that I can understand the content of the website. 
+
+* Implementation: By utilizing a splash page navigation bar, with each of the different pillars prominently listed, information can be easily seen. Selecting the pillar on the navigation bar leads to a page with only items in that pillar. 
+
+* Consensus time to completion: 3 hours
+
+### User Story #2
+* Story: As a user, I want to be able to sort the various categories present on each of the pillar descriptions so that I can easily find what I am looking for. 
+
+* Implementation: Adding a sort function to the tables present on each pillar page allows for users to sort each field alphabetically. Additionally, this can act as a scrolling technique; instead of having to page next, you can sort the opposite way to get the other end of the list. 
+
+* Consensus time to completion: 4 hours
+
+
+### User Story #3 
+* Story: As a user, I don’t want all the information for each pillar to be displayed at once, so that I can digest the information that is shown to me. 
+
+* Implementation: Through the use of pagination, the development team implemented a three-item page limit as to avoid excessive information. The addition of Previous and Next buttons allow easy navigation through each page, and there is an auto-updating location button that allows the user to know how exactly where they are at all times. 
+
+* Consensus time to completion: 3 hours
+
+### User Story #4 
+* Story: As a user, I want to find out more information about an item in a pillar through external sources, so that I can dig deeper into the history. 
+
+* Implementation: On the HTML page for each of the items in each pillar, there is a hyperlink that leads to a Wikipedia, allrecipes, or other external website. This allows the user to explore the background of the object. 
+
+* Consensus time to completion: 1 hour 
+
+### User Story #5 
+* Story: As a developer, I want the website to transition smoothly from page to page, so that the user has a nicer interface to parse through the website’s data. 
+
+* Implementation: Using Javascript, the transitions from each page occur with a fade in/fade out effect. This results in a less jagged user interface that transitions seamlessly from each pillar.  
+
+* Consensus time to completion: 3 hours 
+
+## Planning Poker Discussion 
+Planning poker is a helpful way to get honest response on which each team member believes is the true time to completion. Ideally, this would have been done in the beginning of the web development, but the development team did not know the different types of user stories. Planning poker did a fantastic job of removing the anchoring bias that is typically found in agile development; our estimated times of completion ranged from 2 hours to 12 hours, for the same user story. It was helpful to have discussion afterwards, and a middle ground was reached. 
 
 # Web design
 The splash page was designed to display a home menu and provide easy navigation to our users. The navigation bar was created and included in every page to facilitate smooth browsing throughout the website. A Javascript script was included to add a fade in/fade out feature when navigating between the Cuisine, Recipes and Ingredients model pages. In further work, we could extend this functionality throughout the site. The script was created using Node.js and history.js packages. Every time you switch between the model pages, the table in the current page fades out and loads the table in the clicked/loaded page. The design of each page was created by Carol Huang and applied throughout the website.
@@ -78,3 +136,11 @@ In order to bolster the database for our website, 3 more cuisines, 3 more recipe
 
 Additional information was added to each person’s biography to further emphasize the roles and responsibilities of each member. Other small additions were included such as color changes, font changes, etc., to increase user experience. 
 
+## Phase 3 Additions
+The backend was implemented using Flask and python. In order to do this, we changed the folder structure and added additional files such as the app.py file, among others. These files are necessary for the application of Flask. 
+
+Additionally, the website was hosted on Digital Ocean using the domain name obtained from NameCheap in the previous phases. This required setting up a droplet in Digital Ocean and creating a flask application that connected the IP address to our domain name as well as our repository on GitHub.
+
+We provided a critique on our website as well as another group’s website. Critiquing our website allows us to gain a better understanding on the portions that we did well and any improvements we can make. It also allows us to reflect on the things that we learned throughout the project and address any questions we still have. Simultaneously, critiquing another group’s website provides insight not only for the other group but for us as well. We are able to compare the differences between the two websites and allows both groups to learn from each other. We also used Planning Poker to setup, estimate, and implement five user stories. These user stories can be referenced above.
+
+Other changes and additions that were made to make the website more user friendly and provide better documentation. In order to make the sorting buttons more visible, we changed the background color of the header for each table to an off red color. This allows for the sorting to be more apparent to the user. The about page was updated to reflect and document any additions to the project.
